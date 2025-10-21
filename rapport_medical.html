@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapport Médical</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6 text-sm font-sans">
+
+  <div class="max-w-4xl mx-auto bg-white p-6 shadow-md rounded-lg">
+    <!-- Header Info -->
+    <div class="text-center mb-4">
+      <h1 class="text-xl font-bold">LABORATOIRE D'ANALYSES MEDICALES DR. TOUATI</h1>
+      <p class="italic">Médecin biologiste</p>
+      <p>TEL: 0549 166 001 / 0793 791 579</p>
+    </div>
+
+    <!-- Patient Info -->
+    <div class="grid grid-cols-2 gap-4 mb-6">
+      <div>
+        <p><strong>Médecin traitant:</strong> Dr. BENEDER</p>
+        <p><strong>Nom:</strong> TOUIL</p>
+        <p><strong>Prénom:</strong> FAROUK</p>
+      </div>
+      <div>
+        <p><strong>N°:</strong> 1998</p>
+        <p><strong>Date:</strong> 12-10-2023</p>
+        <p><strong>Age:</strong> 47 ans</p>
+      </div>
+    </div>
+
+    <!-- Biochemistry Section -->
+    <h2 class="text-lg font-semibold mb-2 border-b">BIOCHIMIE - SELECTRA PROM</h2>
+    <table class="table-auto w-full mb-6 border border-gray-300">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="px-2 py-1 border">Examen</th>
+          <th class="px-2 py-1 border">Résultat</th>
+          <th class="px-2 py-1 border">Unités</th>
+          <th class="px-2 py-1 border">Normes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border">
+          <td class="border px-2 py-1">Glucose Sanguin (Glycémie)</td>
+          <td class="border px-2 py-1">0.90</td>
+          <td class="border px-2 py-1">g/l</td>
+          <td class="border px-2 py-1">0.70 - 1.10</td>
+        </tr>
+        <tr>
+          <td class="border px-2 py-1">Cholestérol Total</td>
+          <td class="border px-2 py-1">2.03</td>
+          <td class="border px-2 py-1">g/l</td>
+          <td class="border px-2 py-1">1.20 - 2.20</td>
+        </tr>
+        <tr>
+          <td class="border px-2 py-1">Triglycérides</td>
+          <td class="border px-2 py-1">1.47</td>
+          <td class="border px-2 py-1">g/l</td>
+          <td class="border px-2 py-1">0.30 - 1.60</td>
+        </tr>
+        <tr>
+          <td class="border px-2 py-1">Cholestérol HDL</td>
+          <td class="border px-2 py-1">0.55</td>
+          <td class="border px-2 py-1">g/l</td>
+          <td class="border px-2 py-1">0.30 - 0.70</td>
+        </tr>
+        <tr>
+          <td class="border px-2 py-1">Cholestérol LDL</td>
+          <td class="border px-2 py-1">1.2</td>
+          <td class="border px-2 py-1">g/l</td>
+          <td class="border px-2 py-1">inf à 1.30</td>
+        </tr>
+        <tr>
+          <td class="border px-2 py-1">HbA1c</td>
+          <td class="border px-2 py-1">5.70</td>
+          <td class="border px-2 py-1">%</td>
+          <td class="border px-2 py-1">4 - 6%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Bilan Rénal -->
+    <h2 class="text-lg font-semibold mb-2 border-b">BILAN RÉNAL</h2>
+    <table class="table-auto w-full mb-6 border border-gray-300">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="px-2 py-1 border">Examen</th>
+          <th class="px-2 py-1 border">Résultat</th>
+          <th class="px-2 py-1 border">Unités</th>
+          <th class="px-2 py-1 border">Normes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="border px-2 py-1">Urée Sanguin (Urémie)</td>
+          <td class="border px-2 py-1">0.27</td>
+          <td class="border px-2 py-1">g/l</td>
+          <td class="border px-2 py-1">0.10 - 0.50</td>
+        </tr>
+        <tr>
+          <td class="border px-2 py-1">Créatinine Sanguine</td>
+          <td class="border px-2 py-1">7.79</td>
+          <td class="border px-2 py-1">mg/l</td>
+          <td class="border px-2 py-1">7 - 14</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Hormonologie -->
+    <h2 class="text-lg font-semibold mb-2 border-b">HORMONOLOGIE</h2>
+    <table class="table-auto w-full mb-6 border border-gray-300">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="px-2 py-1 border">Examen</th>
+          <th class="px-2 py-1 border">Résultat</th>
+          <th class="px-2 py-1 border">Unités</th>
+          <th class="px-2 py-1 border">Normes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="border px-2 py-1">TSH us (Thyréostimuline)</td>
+          <td class="border px-2 py-1">1.268</td>
+          <td class="border px-2 py-1">µUI/mL</td>
+          <td class="border px-2 py-1">0.3 - 4.95</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Hématologie -->
+    <h2 class="text-lg font-semibold mb-2 border-b">HÉMATOLOGIE</h2>
+    <table class="table-auto w-full border border-gray-300">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="px-2 py-1 border">Paramètre</th>
+          <th class="px-2 py-1 border">Résultat</th>
+          <th class="px-2 py-1 border">Unités</th>
+          <th class="px-2 py-1 border">Normes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="border px-2 py-1">Globules Blancs</td><td class="border px-2 py-1">7.9</td><td class="border px-2 py-1">10³/mm³</td><td class="border px-2 py-1">4.00 - 10.00</td></tr>
+        <tr><td class="border px-2 py-1">Globules Rouges</td><td class="border px-2 py-1">5.13</td><td class="border px-2 py-1">millions/mm³</td><td class="border px-2 py-1">4.20 - 5.90</td></tr>
+        <tr><td class="border px-2 py-1">Hémoglobine</td><td class="border px-2 py-1">15.0</td><td class="border px-2 py-1">g/dl</td><td class="border px-2 py-1">13.00 - 17.80</td></tr>
+        <tr><td class="border px-2 py-1">Hématocrite</td><td class="border px-2 py-1">46.5</td><td class="border px-2 py-1">%</td><td class="border px-2 py-1">35.00 - 54.00</td></tr>
+        <tr><td class="border px-2 py-1">V.G.M</td><td class="border px-2 py-1">90.6</td><td class="border px-2 py-1">fL</td><td class="border px-2 py-1">82.00 - 100.00</td></tr>
+        <tr><td class="border px-2 py-1">T.G.M.H</td><td class="border px-2 py-1">29.2</td><td class="border px-2 py-1">pg</td><td class="border px-2 py-1">26.00 - 34.00</td></tr>
+        <tr><td class="border px-2 py-1">C.C.M.H</td><td class="border px-2 py-1">32.3</td><td class="border px-2 py-1">g/dl</td><td class="border px-2 py-1">30.00 - 37.00</td></tr>
+        <tr><td class="border px-2 py-1">Plaquettes</td><td class="border px-2 py-1">341</td><td class="border px-2 py-1">10³/mm³</td><td class="border px-2 py-1">120 - 500</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Footer -->
+    <p class="mt-6 text-center text-xs text-gray-500 italic">Données fournies à titre informatif. Toujours consulter un professionnel de santé pour interprétation.</p>
+  </div>
+</body>
+</html>
